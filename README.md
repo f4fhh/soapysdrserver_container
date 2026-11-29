@@ -28,6 +28,7 @@ GitHub Actions builds and publishes multi-architecture images for `linux/amd64` 
 
 ### HISTORY
  - Version 0.1.0: Initial build
+ - Version 0.2.0: Update libmiri6
 
 ### Credits
  - [SoapySDR](https://github.com/pothosware/SoapySDR) the vendor and platform neutral SDR support library
